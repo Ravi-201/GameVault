@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303904623741",
+    "project_id": "gamevault-eec30",
+    "storage_bucket": "gamevault-eec30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303904623741:android:d06f51a82add0360a3b514",
+        "android_client_info": {
+          "package_name": "com.example.gamevault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXX6iCVzJLmUegqQgilzCPEmLqwtUMTo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

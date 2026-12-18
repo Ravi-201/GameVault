@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101018">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/headerText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADD NEW GAME"
+            android:textColor="#A970FF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add a new title to your collection."
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp" />
+
+        <!-- Game Cover -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GAME COVER"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="28dp" />
+
+        <ImageView
+            android:id="@+id/gameCoverImage"
+            android:layout_width="150dp"
+            android:layout_height="190dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:background="#211A30"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery" />
+
+        <Button
+            android:id="@+id/selectCoverButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="SELECT COVER FROM GALLERY"
+            android:backgroundTint="#59316F"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="12dp" />
+
+        <!-- Game Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GAME TITLE"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <EditText
+            android:id="@+id/gameTitleInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter game title"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:backgroundTint="#A970FF"
+            android:inputType="textCapWords" />
+
+        <!-- Platform -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PLATFORM"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <Spinner
+            android:id="@+id/platformSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#A970FF" />
+
+        <!-- Genre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GENRE"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <EditText
+            android:id="@+id/genreInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. RPG, Action, Adventure"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:backgroundTint="#A970FF"
+            android:inputType="textCapWords" />
+
+        <!-- Status -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PLAY STATUS"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <Spinner
+            android:id="@+id/statusSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#A970FF" />
+
+        <!-- Completion -->
+        <TextView
+            android:id="@+id/completionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="COMPLETION: 0%"
+            android:textColor="#C49AFF"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <SeekBar
+            android:id="@+id/completionSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#A970FF"
+            android:thumbTint="#FFFFFF" />
+
+        <!-- Favorite -->
+        <CheckBox
+            android:id="@+id/favoriteCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add to Favorites"
+            android:textColor="#FFFFFF"
+            android:buttonTint="#A970FF"
+            android:layout_marginTop="20dp" />
+
+        <!-- Save -->
+        <Button
+            android:id="@+id/saveGameButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SAVE GAME"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#873DDB"
+            android:layout_marginTop="28dp" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="CANCEL"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#59316F"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
